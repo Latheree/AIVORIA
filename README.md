@@ -6,3 +6,4 @@
 - This App is Used to Kids and Students
 - this might has more protectable
 - This was One of big project.
+- this was an AI platform
