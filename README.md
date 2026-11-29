@@ -4,5 +4,5 @@
 - And It may teach coding Also!
 - Every Age people Can Use this App.
 - This App is Used to Kids and Students
-- This have 4-8 pages.
+- this might has more protectable
 - This was One of big project.
