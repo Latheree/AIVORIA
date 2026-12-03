@@ -5,7 +5,7 @@ FEATURES
 - And It may teach coding Also!
 - Every Age people Can Use this App.
 - This App is Used to Kids and Students
-- this might has more protectable
+- This might has more protectable
 - This was One of big project.
   
 
