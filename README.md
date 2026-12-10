@@ -3,7 +3,7 @@ FEATURES
 - AI-powered personalised learning platform.
 - This will be more usefull for Students.
 - And It may teach coding.
-- Every Age people Can Use this App.
+- This is most usefull.
 - This App is Used to Kids and Students.
   
 
